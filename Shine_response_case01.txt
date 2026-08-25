@@ -1,0 +1,52 @@
+1. What type of cyber attack is shown?-----BEGIN PGP MESSAGE-----
+
+hF4DiiUFUgSDbQMSAQdAQWgDJbo7h3hoBfFQSHCFXE70WwO6+CF3coQpaQJ2lx4w
+tiKV+vpClA8hC5L069Yw9UE4bAZEVypv8UIeOn3Ytd85fvUE+vjHy7NnMUxseQt7
+jE0FCQIDCFCUtJ7cKAxt5TguBgWQGycaLDAoOGqQOFwi8rMBkSqacUHCYgMZ0MP0
+aoK4PeEuVsNKXgUZpe63IVLbrtOyXh74eoD7ddXtwNTpAQkCEMfMnWANM5FeVU9K
+ey9VeE+DZY82QfXZF512QGmkYaAOFOeghkFfJzkAAGcjJiqjs9ZE/W3mGWr+A7cM
+cJzNm3WvIaPpI3UTktTtywoIxaNXe1E11+EITbyv0I5lGde3OXdZAe3rrjcXrTsV
+lzTRnbGwDLNcJ4rH4I2ukiB62YLFxg3QYaQSm0rmrtyQ3bcS9hi0QoK6XPrwqeBt
+n8CCH2fimXTY93F+KZdI0LzG4Iyp1q0bSx/CBoGlNEDneQY0BqXK8gpzeBQEtgbp
+FXKM7VxC5YXMFcTrj6SB/3F3uiEbSdnymymL0YeIeTJZOjgfHgoMmwXB0YZnOFrR
+8IRQItW2gkYoW2JwJHJbM/MIq0hCySqSsWfb6TNK7DRYnNDGkZIRhQemCTAhbBWX
+DFCfUhrbu4+WP0KzSHgP8sSUzEJmnjhkgSzSteaQ00QKH+MmzOnMFk0iR5Jrmgv/
+OD/KQpEYQVI58MDxva4WRFNQd6Vzena8EukgBPH/gyqgXK0GHf2saV4BuNmL8hWP
+M1IHNLhPWbQowY4Lp/9VajUI1Ivnokk2plW6/3EZ7eGyF/r7E7o98IoOCLlZ5mYb
+//NsQ1ey4i8IWgU7uwHdnN1tvouIIc5XhJAos6DUVM2fBSjkufZ4MIv0kRKD2kyR
+U3ZHmOjKp5BUWNHzBXOp9ZPAsMoFBGsFlspvd0HEpVFdV+TBIZDcK2ViXZOAse0l
+OeX4ytVD1ORMbfw31I7Uey3j52Y6p7JoUP27KFfx6wjI+wBBQSgaoP0gq8RBzlqf
+rmxEZZ2PCFNohIPOVpXi9N1GOPwgCHVVFb4okSIVwmd/Wn48TcIK3Dj8bZt0YUPB
+gCC3hQF9DkIqPmQnQ3yu/13sINDpn74QG6xuiAo1Z3U3MLppQGuOpL/ZTAHhYfwr
+JPJobVTX4ZFh80lqcp8D1OiS5Pye+sAVs+LVE9S1PtA0dFIk/TlqfzPyOQY+kSzp
+Eczt6NnfcXJFcpfvKbPcQ7sSDOV/jwF8VrMmSHHXSMqmD0U3Sqj44dKJIML20zID
+hKB9ZzJFfU9LtaClZGIb89d05ngWCp+ZdMTsMXxleLj2yqWYXBbdIFsnbYBqKBlq
+Kg8IFYNR2flZ5pkmTZOr2dwHh9uDV7B8SmX8qSAO3fbacsTXvBwU5xgSHHQ9PQ3n
+nfjp
+=euDj
+-----END PGP MESSAGE-----
+
+
+Brute Force Attack (specifically Password Guessing / Automated Credential Stuffing).
+
+2. What indicators make the activity suspicious?
+
+High Volume of Failed Logins: An unusually high number of failed login attempts (135 failures).
+
+Short Timeframe: All 135 attempts occurred within a rapid 2-minute window, indicating automated tool activity rather than human error.
+
+3. What immediate action should the SOC analyst perform?
+
+Isolate the affected workstation from the local network to contain potential breach spread.
+
+Block the source IP address at the firewall level.
+
+Lock the target user account and trigger a mandatory password reset.
+
+4. What severity level should be assigned?
+
+High Severity, due to the active and automated nature of the threat against system credentials.
+
+5. Give one recommendation to prevent this attack.
+
+Implement an Account Lockout Policy (e.g., automatically lock an account after 3–5 failed attempts) and enforce Multi-Factor Authentication (MFA) across all user endpoints.
